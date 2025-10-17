@@ -1,0 +1,192 @@
+/* Estilos generales */
+body {
+    font-family: 'Montserrat', sans-serif;
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    background-color: #1a1a1a; /* Fondo general en gris muy oscuro */
+    color: #e6e6e6; /* Texto en gris claro para buena legibilidad */
+}
+
+#contenedor {
+    width: 1000px;
+    margin: 0 auto;
+}
+
+/* Estilos para el encabezado */
+header {
+    height: 150px;
+    display: flex;
+    align-items: center;
+}
+
+#logo {
+    background-color: #333333; /* Fondo del logo en gris oscuro */
+    width: 200px;
+    height: 150px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+#slogan {
+    background-color: #262626; /* Fondo del slogan en gris muy oscuro */
+    color: #f2f2f2; /* Texto en gris muy claro */
+    width: 800px;
+    height: 150px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-family: 'Times New Roman', serif;
+    font-size: 32px;
+    text-align: justify;
+}
+
+/* Estilos para la navegación (no aplican a Bootstrap .navbar) */
+nav:not(.navbar) {
+    clear: both;
+    background-color: #404040; /* Fondo de la barra de navegación en gris oscuro */
+    padding: 8px;
+}
+
+nav:not(.navbar) a {
+    margin-right: 12px;
+    color: inherit;
+    text-decoration: none;
+}
+
+/* Estilos para el aside */
+aside {
+    background-color: #333333; /* Fondo del aside en gris oscuro */
+    width: 200px;
+    min-height: 400px;
+    float: left;
+    padding: 8px;
+    box-sizing: border-box;
+    overflow: hidden;
+    color: #e6e6e6; /* Texto en gris claro */
+}
+
+aside p {
+    margin-bottom: 16px;
+    white-space: pre-line;
+}
+
+/* Estilos para la sección principal */
+section {
+    background-color: #262626; /* Fondo de la sección principal en gris muy oscuro */
+    width: 780px;
+    min-height: 400px;
+    float: right;
+    padding: 8px;
+    box-sizing: border-box;
+    overflow: hidden;
+    color: #f2f2f2; /* Texto en gris muy claro */
+}
+
+section p, section article p {
+    margin-bottom: 16px;
+}
+
+article img {
+    display: block;
+    margin: 16px auto;
+    max-width: 100%;
+    height: auto;
+}
+
+/* Estilos para el pie de página */
+footer {
+    clear: both;
+    background-color: #1a1a1a; /* Fondo del pie de página en gris muy oscuro */
+    color: #e6e6e6; /* Texto en gris claro */
+    padding: 12px;
+    text-align: center;
+}
+
+footer div a img {
+    width: 40px;
+    height: 40px;
+}
+
+footer div a img[alt="YouTube"] {
+    width: 50px;
+}
+
+/* ----- Animaciones y demos (añadidas en stylesheet) ----- */
+.anim-container { display:flex; flex-wrap:wrap; gap:16px; margin-top:16px; justify-content:flex-start; }
+.demo-box { color:#111; display:flex; align-items:flex-start; justify-content:flex-start; padding:16px; box-sizing:border-box; border-radius:12px; font-family: inherit; background:#f0f0f0; transition: transform .35s ease, box-shadow .35s ease; width:auto; max-width:720px; height:auto; }
+.demo-box p { margin:0; color: #111; }
+.demo-box:hover { transform: translateY(-6px) scale(1.03); box-shadow: 0 8px 20px rgba(0,0,0,.2); }
+
+/* Específicos */
+.redondeado { border-radius:18px; border:3px solid #a1a1a1; background:#ffffff; color:#111; }
+.transicion { background:#ffeaa7; }
+#sombra { background:#dfe6e9; box-shadow: 0 4px 10px rgba(0,0,0,0.25); }
+#Degradado-lineal { background: linear-gradient(135deg,#74b9ff,#a29bfe); color:#fff; }
+#degradado { background: linear-gradient(90deg,#ff9a9e,#fad0c4); color:#fff; }
+
+/* Rotación (si se usa) */
+@keyframes spin { from { transform: rotate(0deg); } to { transform: rotate(360deg); } }
+.rotate { animation: spin 4s linear infinite; }
+
+/* Responsivo para medios */
+@media (max-width: 1024px) {
+    #contenedor { width: 95%; }
+    section, aside { float: none; width: auto; }
+    .demo-box { width: 100%; }
+    /* Make carousel fluid on smaller screens */
+    .carousel { width: 100%; height: auto; }
+    .carousel-track { height: auto; }
+    .carousel-slide { height: auto; }
+    .carousel-slide img { height: auto; object-fit: contain; }
+}
+
+/* Bootstrap provides carousel styles; removed custom carousel rules to avoid conflicts */
+
+/* ----- Animación específica para el texto de ubicación (actualizada) ----- */
+.location-anim {
+    display: inline-block;
+    padding: 10px 14px;
+    border-radius: 10px;
+    background: linear-gradient(90deg, #fffaf0 0%, #fff2d9 100%);
+    color: #111;
+    font-weight: 600;
+    box-shadow: 0 6px 18px rgba(0,0,0,0.10);
+    /* pulso suave y cambio de tono sutil */
+    animation: pulseGlow 1.6s ease-in-out infinite, toneShift 4s ease-in-out infinite;
+}
+
+@keyframes pulseGlow {
+    0% { transform: scale(1); box-shadow: 0 6px 18px rgba(0,0,0,0.08); }
+    50% { transform: scale(1.02); box-shadow: 0 14px 30px rgba(255,170,80,0.14); }
+    100% { transform: scale(1); box-shadow: 0 6px 18px rgba(0,0,0,0.08); }
+}
+
+@keyframes toneShift {
+    0% { filter: saturate(1) hue-rotate(0deg); }
+    50% { filter: saturate(1.05) hue-rotate(6deg); }
+    100% { filter: saturate(1) hue-rotate(0deg); }
+}
+
+.location-anim:hover {
+    transform: translateY(-6px) scale(1.03);
+    box-shadow: 0 20px 40px rgba(0,0,0,0.22);
+    transition: transform 220ms ease, box-shadow 220ms ease;
+}
+
+/* ----- Estilo específico para la caja de 'Somos' (.info-box) ----- */
+.info-box {
+    background: linear-gradient(180deg, #fffefa 0%, #fff1d6 100%);
+    border-left: 6px solid #ffb347;
+    color: #111;
+    animation: infoSlide 0.8s cubic-bezier(.2,.9,.3,1) both;
+}
+
+@keyframes infoSlide {
+    0% { opacity: 0; transform: translateX(-18px) scale(.98); }
+    60% { opacity: 1; transform: translateX(6px) scale(1.01); }
+    100% { opacity: 1; transform: translateX(0) scale(1); }
+}
+
+.info-box:hover { transform: translateY(-6px); box-shadow: 0 10px 30px rgba(0,0,0,0.18); }

@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Somos</title>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700&display=swap" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <style>
+        #contenedor {
+            display: flex;
+            flex-direction: column;
+            min-height: 100vh;
+        }
+
+        main {
+            flex: 1;
+            display: flex;
+        }
+
+        aside {
+            background-color: #333333; /* Fondo del aside en gris oscuro */
+            width: 200px;
+            min-height: 100%;
+            padding: 8px;
+            box-sizing: border-box;
+            overflow: hidden;
+            color: #e6e6e6; /* Texto en gris claro */
+        }
+
+        footer {
+            background-color: #1a1a1a; /* Fondo del pie de página en gris muy oscuro */
+            color: #e6e6e6; /* Texto en gris claro */
+            padding: 12px;
+            text-align: center;
+        }
+
+        #logo {
+            background-color: #333333; /* Fondo del logo en gris oscuro */
+            width: 200px;
+            height: 150px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        iframe {
+            display: block;
+            margin: 0 auto; /* Centra el video horizontalmente */
+        }
+    </style>
+</head>
+<body>
+    <div id="contenedor">
+        <header>
+            <div id="logo">
+                <img src="logo.png" alt="Logo" width="100" height="100">
+            </div>
+            <div id="slogan">
+                <p>Conoce más sobre Kendrick Lamar</p>
+            </div>
+        </header>
+    <!-- Bootstrap responsive navbar: always collapsed (vertical until toggled) -->
+    <nav class="navbar navbar-dark bg-dark">
+            <div class="container-fluid">
+                <a class="navbar-brand" href="inicio.html">Kendrick</a>
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNavbar" aria-controls="mainNavbar" aria-expanded="false" aria-label="Toggle navigation">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+                <div class="collapse navbar-collapse" id="mainNavbar">
+                    <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+                        <li class="nav-item">
+                            <a class="nav-link" href="inicio.html">Inicio</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link active" aria-current="page" href="somos.html">Somos</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="servicios.html">Carrera</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="ubicacion.html">Ubicación</a>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </nav>
+        <main>
+            <aside>
+                <p>🔹 Nombre real: Kendrick Lamar Duckworth</p>
+                <p>🔹 Nació: 17 de junio de 1987, en Compton, California</p>
+                <p>🔹 Géneros: Hip hop, rap, jazz rap</p>
+                <p>🔹 Alias: K-Dot</p>
+            </aside>
+            <div id="contenido">
+                <section>
+                    <h1>¿Quien es Kendrick Lamar?</h1>
+                    <div class="anim-container">
+                        <div class="demo-box info-box">
+                            <p>Kendrick Lamar es un rapero, compositor y productor estadounidense, considerado uno de los artistas más influyentes del hip hop contemporáneo. Nació el 17 de junio de 1987 en Compton, California, una ciudad marcada por la violencia de pandillas y la pobreza, contexto que influyó profundamente en su música.</p>
+                        </div>
+                    </div>
+                     <iframe width="560" height="315" src="https://www.youtube.com/embed/75wmW7xjyog" title="Kendrick Lamar - Video" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+
+                    <div class="mt-4 d-flex justify-content-center">
+                        <div class="card" style="width: 18rem;">
+                            <div class="card-body">
+                                <h5 class="card-title">Kendrick en Spotify</h5>
+                                <p class="card-text">Escucha la discografía y playlists de Kendrick Lamar en Spotify.</p>
+                                <a href="https://open.spotify.com/intl-es/artist/2YZyLoL8N0Wb9xBt1NhZWg" target="_blank" rel="noopener noreferrer" class="btn btn-success">Abrir en Spotify</a>
+                            </div>
+                        </div>
+                    </div>
+                 </section>
+            </div>
+        </main>
+        <footer>
+            <p>Derechos reservados</p>
+            <p>Contáctenos en <a href="mailto:TDEBUSINESS@GMAIL.COM">TDEBUSINESS@GMAIL.COM</a></p>
+            <div>
+                <a href="https://www.instagram.com/kendricklamar/" target="_blank">
+                    <img src="instagram.png" alt="Instagram" width="40" height="40">
+                </a>
+                <a href="https://x.com/kendricklamar" target="_blank">
+                    <img src="x.png" alt="x" width="40" height="40">
+                </a>
+                <a href="https://www.youtube.com/channel/UC3lBXcrKFnFAFkfVk5WuKcQ" target="_blank">
+                    <img src="youtube.png" alt="YouTube" width="50" height="40">
+                </a>
+            </div>
+        </footer>
+    </div>
+</div>
+
+    <!-- Bootstrap JS (bundle includes Popper) -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Carrera</title>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700&display=swap" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div id="contenedor">
+        <header>
+            <div id="logo">
+                <img src="logo.png" alt="Logo" width="100" height="100">
+            </div>
+            <div id="slogan">
+                <p>Carrera de Kendrick Lamar</p>
+            </div>
+        </header>
+    <!-- Bootstrap responsive navbar (copiado de somos/ubicacion) -->
+    <nav class="navbar navbar-dark bg-dark">
+            <div class="container-fluid">
+                <a class="navbar-brand" href="index.html">Kendrick</a>
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNavbar" aria-controls="mainNavbar" aria-expanded="false" aria-label="Toggle navigation">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+                <div class="collapse navbar-collapse" id="mainNavbar">
+                    <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+                        <li class="nav-item"><a class="nav-link" href="index.html">Inicio</a></li>
+                        <li class="nav-item"><a class="nav-link" href="somos.html">Somos</a></li>
+                        <li class="nav-item"><a class="nav-link active" href="servicios.html">Carrera</a></li>
+                        <li class="nav-item"><a class="nav-link" href="ubicacion.html">Ubicación</a></li>
+                    </ul>
+                </div>
+            </div>
+        </nav>
+        <section>
+            <h1>Carrera</h1>
+            <h2>Inicios</h2>
+            <p>Kendrick Lamar nació en Compton, California, en 1987. Inspirado por Tupac Shakur y Dr. Dre, comenzó a rapear bajo el nombre artístico K-Dot. Llamó la atención con sus primeros mixtapes, especialmente Overly Dedicated en 2010.</p>
+
+            <h2>Salto a la fama</h2>
+            <p>En 2011 lanzó Section.80, su primer álbum de estudio independiente, donde abordó temas sociales como la pobreza y el racismo. Un año después, en 2012, alcanzó reconocimiento mundial con good kid, m.A.A.d city, un disco conceptual que narra su adolescencia en Compton y que rápidamente se convirtió en un clásico moderno del hip hop.</p>
+
+            <h2>Consagración</h2>
+            <p>En 2015 publicó To Pimp a Butterfly, un álbum innovador que combinó rap con jazz, funk y soul. Este trabajo fue aclamado por su profundidad política y cultural, al centrarse en la discriminación racial y la identidad afroamericana. En 2017 lanzó DAMN., un álbum más accesible al público general que logró un enorme éxito comercial y crítico. Gracias a este disco, Kendrick Lamar recibió el Premio Pulitzer de Música, convirtiéndose en el primer rapero en obtenerlo.</p>
+
+            <h2>Etapa reciente</h2>
+            <p>En 2022 regresó con Mr. Morale & the Big Steppers, un álbum doble en el que explora temas más personales e introspectivos, como la salud mental, el trauma familiar y la búsqueda de autoconocimiento.</p>
+
+            <h2>Logros y legado</h2>
+            <p>Kendrick Lamar ha ganado múltiples premios Grammy y es considerado uno de los mejores letristas de su generación. Su obra ha redefinido el hip hop contemporáneo, demostrando que el rap puede ser un vehículo de arte, crítica social y reflexión personal.</p>
+
+        <!-- Tabla de logros destacables (Bootstrap) -->
+        <div class="container table-responsive mt-4">
+            <h2 class="mb-3">Logros destacables</h2>
+            <table class="table table-dark table-striped table-hover">
+                <thead>
+                    <tr>
+                        <th>Año</th>
+                        <th>Logro</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>2017</td>
+                        <td>Publicación de <em>DAMN.</em>, éxito comercial y crítico.</td>
+                    </tr>
+                    <tr>
+                        <td>2018</td>
+                        <td>Primer rapero en ganar el Premio Pulitzer de Música (por <em>DAMN.</em>).</td>
+                    </tr>
+                    <tr>
+                        <td>2010–2023</td>
+                        <td>Más de 17 premios Grammy en distintas categorías.</td>
+                    </tr>
+                    <tr>
+                        <td>2012</td>
+                        <td><em>good kid, m.A.A.d city</em> — reconocimiento internacional y álbum icónico.</td>
+                    </tr>
+                    <tr>
+                        <td>2015</td>
+                        <td><em>To Pimp a Butterfly</em> — aclamado por su innovación musical y mensaje social.</td>
+                    </tr>
+                    <tr>
+                        <td>Actualmente</td>
+                        <td>Amplio reconocimiento en medios y premios (Rolling Stone, BET, MTV, entre otros).</td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+        <!-- Botón para abrir modal de Kendrick -->
+        <div class="d-flex justify-content-center my-4">
+            <button type="button" class="btn btn-primary" data-bs-toggle="modal" data-bs-target="#kendrickModal">
+                Más sobre Kendrick
+            </button>
+        </div>
+
+        <!-- Modal de Kendrick Lamar -->
+        <div class="modal fade" id="kendrickModal" tabindex="-1" aria-labelledby="kendrickModalLabel" aria-hidden="true">
+            <div class="modal-dialog modal-lg modal-dialog-centered">
+                <div class="modal-content bg-light text-dark" style="background-color:#f5f5f5; color:#111;">
+                    <div class="modal-header">
+                        <h5 class="modal-title" id="kendrickModalLabel">Kendrick Lamar</h5>
+                        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                    </div>
+                    <div class="modal-body">
+                        <div class="row">
+                            <div class="col-md-5">
+                                <img src="kendrick-retrato.jpg" alt="Kendrick Lamar" class="img-fluid rounded">
+                            </div>
+                            <div class="col-md-7">
+                                <p><strong>Kendrick Lamar Duckworth</strong> (nacido 17 de junio de 1987) es un rapero y compositor de Compton, California. Su trabajo combina narrativas personales con fuertes mensajes sociales y ha sido clave para la evolución del hip hop contemporáneo.</p>
+                                <ul>
+                                    <li>Referente de la cultura afroamericana</li>
+                                    <li>Más de 17 premios Grammy</li>
+                                    <li>Álbumes clave: <em>good kid, m.A.A.d city</em>, <em>To Pimp a Butterfly</em>, <em>DAMN.</em></li>
+                                </ul>
+                                <p>Explora su música en plataformas oficiales o vuelve a la página para más detalles.</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="modal-footer">
+                        <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Cerrar</button>
+                        <a href="https://open.spotify.com/intl-es/artist/2YZyLoL8N0Wb9xBt1NhZWg" target="_blank" rel="noopener noreferrer" class="btn btn-success">Abrir en Spotify</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+        </section>
+        <aside>
+            <p>🔹 Nombre real: Kendrick Lamar Duckworth</p>
+            <p>🔹 Nació: 17 de junio de 1987, en Compton, California</p>
+            <p>🔹 Géneros: Hip hop, rap, jazz rap</p>
+            <p>🔹 Alias: K-Dot</p>
+        </aside>
+        <footer>
+            <p>Derechos reservados</p>
+            <p>Contáctenos en <a href="mailto:TDEBUSINESS@GMAIL.COM">TDEBUSINESS@GMAIL.COM</a></p>
+            <div>
+                <a href="https://www.instagram.com/kendricklamar/" target="_blank">
+                    <img src="instagram.png" alt="Instagram" width="40" height="40">
+                </a>
+                <a href="https://x.com/kendricklamar" target="_blank">
+                    <img src="x.png" alt="x" width="40" height="40">
+                </a>
+                <a href="https://www.youtube.com/channel/UC3lBXcrKFnFAFkfVk5WuKcQ" target="_blank">
+                    <img src="youtube.png" alt="YouTube" width="50" height="40">
+                </a>
+            </div>
+        </footer>
+    </div>
+    <!-- Bootstrap JS (bundle includes Popper) -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
